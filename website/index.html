@@ -1,0 +1,865 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bio-Convergence in Israel - Executive Summary</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f5f5f5;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            background: white;
+            min-height: 100vh;
+        }
+        
+        header {
+            border-bottom: 2px solid #0066B3;
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+        
+        h1 {
+            color: #0066B3;
+            font-size: 32px;
+            margin-bottom: 10px;
+        }
+        
+        .subtitle {
+            color: #666;
+            font-size: 16px;
+        }
+        
+        .video-container {
+            position: relative;
+            padding-bottom: 56.25%; /* 16:9 aspect ratio */
+            height: 0;
+            overflow: hidden;
+            margin: 30px 0;
+            background: #000;
+        }
+        
+        .video-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+        }
+        
+        .executive-summary {
+            background: #f9f9f9;
+            padding: 30px;
+            margin-bottom: 30px;
+            border-left: 4px solid #0066B3;
+        }
+        
+        .executive-summary h2 {
+            color: #0066B3;
+            margin-bottom: 15px;
+        }
+        
+        .executive-summary p {
+            margin-bottom: 15px;
+        }
+        
+        .key-stats {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+            margin: 30px 0;
+        }
+        
+        .stat-box {
+            background: white;
+            padding: 20px;
+            border: 1px solid #ddd;
+            text-align: center;
+        }
+        
+        .stat-number {
+            font-size: 28px;
+            font-weight: bold;
+            color: #0066B3;
+            display: block;
+            margin-bottom: 5px;
+        }
+        
+        .stat-label {
+            font-size: 14px;
+            color: #666;
+        }
+        
+        .tabs {
+            margin-top: 30px;
+        }
+        
+        .tab-buttons {
+            display: flex;
+            border-bottom: 2px solid #ddd;
+            margin-bottom: 20px;
+        }
+        
+        .tab-button {
+            background: none;
+            border: none;
+            padding: 15px 30px;
+            font-size: 16px;
+            cursor: pointer;
+            color: #666;
+            border-bottom: 3px solid transparent;
+            transition: all 0.3s;
+        }
+        
+        .tab-button:hover {
+            color: #0066B3;
+        }
+        
+        .tab-button.active {
+            color: #0066B3;
+            border-bottom-color: #0066B3;
+            font-weight: bold;
+        }
+        
+        .tab-content {
+            display: none;
+            padding: 20px;
+            background: #f9f9f9;
+        }
+        
+        .tab-content.active {
+            display: block;
+        }
+        
+        .tab-content h3 {
+            color: #0066B3;
+            margin-bottom: 15px;
+        }
+        
+        .tab-content ul {
+            list-style: none;
+            padding-left: 0;
+        }
+        
+        .tab-content li {
+            padding: 10px 0;
+            border-bottom: 1px solid #ddd;
+        }
+        
+        .tech-items {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+            margin-top: 25px;
+        }
+        
+        .tech-item {
+            background: white;
+            padding: 20px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+        }
+        
+        .tech-visual {
+            text-align: center;
+            margin-bottom: 15px;
+        }
+        
+        .tech-item h4 {
+            color: #0066B3;
+            font-size: 18px;
+            margin-bottom: 8px;
+        }
+        
+        .tech-item p {
+            font-size: 14px;
+            color: #555;
+            margin-bottom: 10px;
+        }
+        
+        .tech-item ul {
+            list-style: disc;
+            padding-left: 20px;
+            margin-top: 10px;
+        }
+        
+        .tech-item li {
+            padding: 5px 0;
+            border: none;
+            font-size: 14px;
+            color: #666;
+        }
+        
+        .intro-text {
+            margin-bottom: 20px;
+            padding: 15px;
+            background: #E3F2FD;
+            border-left: 4px solid #0066B3;
+        }
+        
+        .startup-list {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+        
+        .startup-card {
+            background: white;
+            padding: 20px;
+            border: 1px solid #ddd;
+            border-left: 4px solid #0066B3;
+        }
+        
+        .startup-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 10px;
+        }
+        
+        .startup-header h4 {
+            color: #0066B3;
+            font-size: 18px;
+            margin: 0;
+        }
+        
+        .stage-badge {
+            padding: 5px 12px;
+            border-radius: 3px;
+            font-size: 12px;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+        
+        .stage-badge.seed {
+            background: #E8F5E9;
+            color: #2E7D32;
+        }
+        
+        .stage-badge.clinical {
+            background: #FFF3E0;
+            color: #E65100;
+        }
+        
+        .stage-badge.growth {
+            background: #E3F2FD;
+            color: #1565C0;
+        }
+        
+        .stage-badge.mature {
+            background: #F3E5F5;
+            color: #6A1B9A;
+        }
+        
+        .category {
+            font-size: 14px;
+            color: #666;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        
+        .description {
+            font-size: 14px;
+            color: #555;
+            line-height: 1.6;
+            margin-bottom: 12px;
+        }
+        
+        .startup-tags {
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+        
+        .tag {
+            padding: 4px 10px;
+            background: #E8EAF6;
+            color: #0066B3;
+            border-radius: 3px;
+            font-size: 12px;
+        }
+        
+        .startup-info-box {
+            background: #F9F9F9;
+            padding: 20px;
+            border: 2px solid #0066B3;
+            border-radius: 4px;
+        }
+        
+        .startup-info-box h4 {
+            color: #0066B3;
+            margin-bottom: 15px;
+        }
+        
+        .startup-info-box ul {
+            list-style: disc;
+            padding-left: 20px;
+            margin-bottom: 15px;
+        }
+        
+        .startup-info-box li {
+            padding: 5px 0;
+            border: none;
+        }
+        
+        .note {
+            font-size: 13px;
+            color: #666;
+            font-style: italic;
+            margin-top: 15px;
+            padding-top: 15px;
+            border-top: 1px solid #ddd;
+        }
+        
+        .fab-section {
+            background: white;
+            padding: 20px;
+            margin-bottom: 25px;
+            border: 1px solid #ddd;
+            border-left: 4px solid #0066B3;
+        }
+        
+        .fab-section h4 {
+            color: #0066B3;
+            font-size: 18px;
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #E3F2FD;
+        }
+        
+        .fab-details {
+            font-size: 14px;
+        }
+        
+        .fab-details p {
+            margin-bottom: 10px;
+        }
+        
+        .fab-details strong {
+            color: #333;
+        }
+        
+        .fab-details ul {
+            list-style: disc;
+            padding-left: 20px;
+            margin: 10px 0;
+        }
+        
+        .fab-details li {
+            padding: 5px 0;
+            color: #555;
+            line-height: 1.5;
+        }
+        
+        @media (max-width: 768px) {
+            .tech-items {
+                grid-template-columns: 1fr;
+            }
+            .key-stats {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            .tab-buttons {
+                flex-direction: column;
+            }
+            
+            .startup-header {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Bio-Convergence in Israel</h1>
+            <p class="subtitle">Silicon Technologies Meet Biology - Executive Summary</p>
+        </header>
+
+        <!-- YouTube Video -->
+        <div class="video-container">
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/XfRRwUMbeQc?si=K6ZQXLaXGzPTBtSU" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+
+        <!-- Executive Summary -->
+        <section class="executive-summary">
+            <h2>Executive Summary</h2>
+            <p>
+                <strong>Bio-convergence</strong> – the fusion of biology with engineering and electronics – is emerging as a powerful engine of medical innovation. 
+                It merges advances in semiconductors, sensors, and micro-mechanics with life sciences to create "bio-electronic" solutions that monitor, 
+                diagnose, or even treat conditions in new ways.
+            </p>
+            <p>
+                Israel has recognized bioconvergence as a strategic growth area, leveraging its robust high-tech and life-science ecosystems. 
+                The Israel Innovation Authority (IIA) identified approximately 80 Israeli startups already active at this biology-technology interface.
+            </p>
+            <p>
+                Major hospitals like Rambam Health Care Campus and Sheba Medical Center are fostering med-tech innovation, providing clinical testbeds 
+                for new devices. Intel, with its semiconductor prowess in Israel and globally, is well-positioned to contribute through chip design, 
+                manufacturing, and AI integration capabilities.
+            </p>
+        </section>
+
+        <!-- Tabs Section -->
+        <div class="tabs">
+            <div class="tab-buttons">
+                <button class="tab-button active" onclick="openTab('technologies')">Technologies</button>
+                <button class="tab-button" onclick="openTab('startups')">Israeli Startups</button>
+                <button class="tab-button" onclick="openTab('si-tech')">Si Technologies</button>
+            </div>
+
+            <!-- Technologies Tab -->
+            <div id="technologies" class="tab-content active">
+                <h3>Bio-Convergence Technologies</h3>
+                <p>Bio-convergence integrates silicon semiconductor technologies with biological systems to create innovative medical devices and diagnostic tools.</p>
+                
+                <div class="tech-items">
+                    <div class="tech-item">
+                        <div class="tech-visual">
+                            <svg width="80" height="80" viewBox="0 0 80 80">
+                                <rect x="10" y="10" width="60" height="60" rx="4" fill="#E3F2FD" stroke="#0066B3" stroke-width="2"/>
+                                <circle cx="25" cy="25" r="3" fill="#0066B3"/>
+                                <circle cx="40" cy="25" r="3" fill="#0066B3"/>
+                                <circle cx="55" cy="25" r="3" fill="#0066B3"/>
+                                <circle cx="25" cy="40" r="3" fill="#0066B3"/>
+                                <circle cx="40" cy="40" r="3" fill="#0066B3"/>
+                                <circle cx="55" cy="40" r="3" fill="#0066B3"/>
+                                <circle cx="25" cy="55" r="3" fill="#0066B3"/>
+                                <circle cx="40" cy="55" r="3" fill="#0066B3"/>
+                                <circle cx="55" cy="55" r="3" fill="#0066B3"/>
+                                <path d="M25 25 L40 40 M40 25 L55 40 M25 40 L40 55" stroke="#0066B3" stroke-width="1" opacity="0.5"/>
+                            </svg>
+                        </div>
+                        <h4>CMOS Biosensors</h4>
+                        <p><strong>Silicon-based sensors that detect biological signals</strong></p>
+                        <ul>
+                            <li>Custom ASICs for biological signal detection</li>
+                            <li>Ultra-low-power designs for implantable devices</li>
+                            <li>High sensitivity detection of biomolecules, pH, temperature</li>
+                            <li>Integration with CMOS image sensors for cell analysis</li>
+                        </ul>
+                    </div>
+
+                    <div class="tech-item">
+                        <div class="tech-visual">
+                            <svg width="80" height="80" viewBox="0 0 80 80">
+                                <rect x="15" y="20" width="50" height="40" rx="3" fill="#E8F5E9" stroke="#0066B3" stroke-width="2"/>
+                                <path d="M20 30 Q25 35 30 30 T40 30 T50 30 T60 30" stroke="#0066B3" stroke-width="2" fill="none"/>
+                                <path d="M20 40 Q25 45 30 40 T40 40 T50 40 T60 40" stroke="#0066B3" stroke-width="2" fill="none"/>
+                                <path d="M20 50 Q25 55 30 50 T40 50 T50 50 T60 50" stroke="#0066B3" stroke-width="2" fill="none"/>
+                                <circle cx="35" cy="35" r="2" fill="#FF5722"/>
+                                <circle cx="45" cy="45" r="2" fill="#FF5722"/>
+                            </svg>
+                        </div>
+                        <h4>Lab-on-Chip (LoC)</h4>
+                        <p><strong>Microfluidic systems on silicon substrates</strong></p>
+                        <ul>
+                            <li>Miniaturized chemical/biochemical analysis systems</li>
+                            <li>Silicon microfabrication for fluid channels</li>
+                            <li>Integrated sensors and electrodes for assays</li>
+                            <li>Point-of-care diagnostics with minimal sample volumes</li>
+                        </ul>
+                    </div>
+
+                    <div class="tech-item">
+                        <div class="tech-visual">
+                            <svg width="80" height="80" viewBox="0 0 80 80">
+                                <ellipse cx="40" cy="40" rx="25" ry="20" fill="#FFF3E0" stroke="#0066B3" stroke-width="2"/>
+                                <rect x="32" y="25" width="16" height="10" rx="2" fill="#0066B3"/>
+                                <path d="M40 35 L40 50" stroke="#0066B3" stroke-width="2"/>
+                                <path d="M35 45 L40 50 L45 45" stroke="#0066B3" stroke-width="2" fill="none"/>
+                                <circle cx="30" cy="42" r="1.5" fill="#FF5722"/>
+                                <circle cx="50" cy="42" r="1.5" fill="#FF5722"/>
+                                <path d="M25 50 Q40 55 55 50" stroke="#0066B3" stroke-width="1" stroke-dasharray="2,2"/>
+                            </svg>
+                        </div>
+                        <h4>Implantable Bioelectronics</h4>
+                        <p><strong>Silicon devices that interface with living tissue</strong></p>
+                        <ul>
+                            <li>Neurostimulators for Parkinson's and chronic pain</li>
+                            <li>Brain-computer interfaces with neural probes</li>
+                            <li>Cardiac monitoring devices with wireless transmission</li>
+                            <li>Biocompatible packaging and hermetic sealing</li>
+                        </ul>
+                    </div>
+
+                    <div class="tech-item">
+                        <div class="tech-visual">
+                            <svg width="80" height="80" viewBox="0 0 80 80">
+                                <rect x="25" y="30" width="30" height="20" rx="15" fill="#F3E5F5" stroke="#0066B3" stroke-width="2"/>
+                                <circle cx="40" cy="40" r="8" fill="#E3F2FD" stroke="#0066B3" stroke-width="1.5"/>
+                                <path d="M36 40 L38 42 L44 36" stroke="#0066B3" stroke-width="2" fill="none" stroke-linecap="round"/>
+                                <rect x="20" y="28" width="2" height="4" fill="#0066B3"/>
+                                <rect x="58" y="28" width="2" height="4" fill="#0066B3"/>
+                                <path d="M30 50 Q35 53 40 50 Q45 47 50 50" stroke="#0066B3" stroke-width="1" stroke-dasharray="2,2"/>
+                            </svg>
+                        </div>
+                        <h4>Wearable Health Sensors</h4>
+                        <p><strong>Silicon-based continuous health monitoring</strong></p>
+                        <ul>
+                            <li>Smartwatch biosensors (ECG, SpO₂, PPG)</li>
+                            <li>Electronic skin patches with flex circuits</li>
+                            <li>Custom silicon for power-efficient edge AI</li>
+                            <li>Continuous glucose monitoring with MEMS sensors</li>
+                        </ul>
+                    </div>
+
+                    <div class="tech-item">
+                        <div class="tech-visual">
+                            <svg width="80" height="80" viewBox="0 0 80 80">
+                                <circle cx="40" cy="40" r="20" fill="#E8EAF6" stroke="#0066B3" stroke-width="2"/>
+                                <circle cx="30" cy="35" r="4" fill="#0066B3"/>
+                                <circle cx="50" cy="35" r="4" fill="#0066B3"/>
+                                <circle cx="40" cy="50" r="4" fill="#0066B3"/>
+                                <circle cx="25" cy="45" r="3" fill="#0066B3" opacity="0.5"/>
+                                <circle cx="55" cy="45" r="3" fill="#0066B3" opacity="0.5"/>
+                                <path d="M30 35 Q40 42 50 35" stroke="#0066B3" stroke-width="1.5" fill="none"/>
+                                <path d="M25 45 L40 50 L55 45" stroke="#0066B3" stroke-width="1" opacity="0.5"/>
+                            </svg>
+                        </div>
+                        <h4>Neuromorphic Computing</h4>
+                        <p><strong>Brain-inspired silicon architectures</strong></p>
+                        <ul>
+                            <li>Intel Loihi chips for pattern recognition</li>
+                            <li>Ultra-low-power biosignal processing</li>
+                            <li>Spiking neural networks in silicon</li>
+                            <li>Real-time analysis of medical device data</li>
+                        </ul>
+                    </div>
+
+                    <div class="tech-item">
+                        <div class="tech-visual">
+                            <svg width="80" height="80" viewBox="0 0 80 80">
+                                <rect x="25" y="30" width="30" height="20" rx="2" fill="#0066B3" opacity="0.8"/>
+                                <rect x="20" y="25" width="40" height="30" rx="3" fill="none" stroke="#0066B3" stroke-width="2"/>
+                                <path d="M30 40 L50 40 M35 35 L35 45 M45 35 L45 45" stroke="#E3F2FD" stroke-width="1"/>
+                                <circle cx="40" cy="40" r="3" fill="#FF5722"/>
+                                <path d="M15 50 Q20 45 25 50" stroke="#0066B3" stroke-width="1.5" fill="none"/>
+                                <path d="M60 50 Q55 45 60 40" stroke="#0066B3" stroke-width="1.5" fill="none"/>
+                            </svg>
+                        </div>
+                        <h4>Advanced Packaging</h4>
+                        <p><strong>Protecting silicon in biological environments</strong></p>
+                        <ul>
+                            <li>Biocompatible encapsulation materials</li>
+                            <li>Hermetic sealing for long-term implants</li>
+                            <li>Flexible substrates for conformable devices</li>
+                            <li>Wireless power and data transmission integration</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Israeli Startups Tab -->
+            <div id="startups" class="tab-content">
+                <h3>Israeli Bio-Convergence Startups</h3>
+                <p class="intro-text">The Israel Innovation Authority identified approximately <strong>80 Israeli startups</strong> operating at the biology-technology interface. Below is a curated selection of leading companies across different stages of development:</p>
+                
+                <div class="startup-list">
+                    <div class="startup-card mature">
+                        <div class="startup-header">
+                            <h4>CardiacSense</h4>
+                            <span class="stage-badge mature">Mature / Commercial</span>
+                        </div>
+                        <p class="category">Wearable Health Monitoring</p>
+                        <p class="description">Medical-grade smartwatch with FDA-cleared ECG and SpO₂ monitoring. Continuous vital sign tracking with arrhythmia detection using PPG sensors. Device alerts physicians via cloud.</p>
+                        <div class="startup-tags">
+                            <span class="tag">Wearables</span>
+                            <span class="tag">FDA Cleared</span>
+                            <span class="tag">AI/ML</span>
+                        </div>
+                    </div>
+
+                    <div class="startup-card growth">
+                        <div class="startup-header">
+                            <h4>Vectorious Medical Technologies</h4>
+                            <span class="stage-badge growth">Growth Stage</span>
+                        </div>
+                        <p class="category">Implantable Sensors</p>
+                        <p class="description">V-LAP wireless micro-sensor implanted in the heart's left atrium to measure pressure and prevent heart failure hospitalizations. Battery-free implant powered externally via wireless belt.</p>
+                        <div class="startup-tags">
+                            <span class="tag">Implantables</span>
+                            <span class="tag">Heart Failure</span>
+                            <span class="tag">Wireless</span>
+                        </div>
+                    </div>
+
+                    <div class="startup-card mature">
+                        <div class="startup-header">
+                            <h4>Sight Diagnostics</h4>
+                            <span class="stage-badge mature">Mature / Commercial</span>
+                        </div>
+                        <p class="category">Lab-on-Chip Diagnostics</p>
+                        <p class="description">Microfluidics and machine vision blood analyzer that performs complete blood counts from finger prick at point-of-care. Rapid CBC analysis using AI-powered computer vision.</p>
+                        <div class="startup-tags">
+                            <span class="tag">Lab-on-Chip</span>
+                            <span class="tag">Point-of-Care</span>
+                            <span class="tag">AI Vision</span>
+                        </div>
+                    </div>
+
+                    <div class="startup-card mature">
+                        <div class="startup-header">
+                            <h4>Alpha Omega</h4>
+                            <span class="stage-badge mature">Established</span>
+                        </div>
+                        <p class="category">Neurosurgery Systems</p>
+                        <p class="description">Advanced neurophysiology systems for deep brain stimulation and intraoperative monitoring during neurosurgical procedures. Leading provider of brain surgery technology.</p>
+                        <div class="startup-tags">
+                            <span class="tag">Neurotechnology</span>
+                            <span class="tag">DBS</span>
+                            <span class="tag">Clinical</span>
+                        </div>
+                    </div>
+
+                    <div class="startup-card clinical">
+                        <div class="startup-header">
+                            <h4>BrainsGate</h4>
+                            <span class="stage-badge clinical">Clinical Stage</span>
+                        </div>
+                        <p class="category">Neurostimulation / Electroceuticals</p>
+                        <p class="description">Implantable electrode system for acute stroke treatment via sphenopalatine ganglion stimulation. Stimulates nerve to increase brain blood flow through electrical impulses.</p>
+                        <div class="startup-tags">
+                            <span class="tag">Implantables</span>
+                            <span class="tag">Stroke</span>
+                            <span class="tag">Neuromodulation</span>
+                        </div>
+                    </div>
+
+                    <div class="startup-card growth">
+                        <div class="startup-header">
+                            <h4>Tissue Dynamics</h4>
+                            <span class="stage-badge growth">Growth Stage</span>
+                        </div>
+                        <p class="category">Organ-on-Chip / Drug Testing</p>
+                        <p class="description">Bionic organ-on-chip platform with embedded sensors to monitor human tissue responses to drugs in real-time. "Tiny bionic organs" for toxicity and efficacy testing.</p>
+                        <div class="startup-tags">
+                            <span class="tag">Organ-on-Chip</span>
+                            <span class="tag">Biosensors</span>
+                            <span class="tag">Drug Discovery</span>
+                        </div>
+                    </div>
+
+                    <div class="startup-card growth">
+                        <div class="startup-header">
+                            <h4>Biobeat</h4>
+                            <span class="stage-badge growth">Growth Stage</span>
+                        </div>
+                        <p class="category">Wearable Monitoring</p>
+                        <p class="description">Wrist and chest monitors that measure blood pressure cufflessly via sensor fusion. Continuous vital sign monitoring for hospital and remote patient monitoring.</p>
+                        <div class="startup-tags">
+                            <span class="tag">Wearables</span>
+                            <span class="tag">Blood Pressure</span>
+                            <span class="tag">Remote Monitoring</span>
+                        </div>
+                    </div>
+
+                    <div class="startup-info-box">
+                        <h4>📊 Israeli Bio-Convergence Ecosystem</h4>
+                        <ul>
+                            <li><strong>~80 startups</strong> identified by Israel Innovation Authority (IIA)</li>
+                            <li><strong>NIS 75M</strong> government investment in bio-devices lab infrastructure</li>
+                            <li><strong>600+ medical device companies</strong> in Israel's broader medtech ecosystem</li>
+                            <li><strong>500+ digital health companies</strong> with AI capabilities</li>
+                            <li><strong>$1.6B</strong> in medical device exports annually</li>
+                        </ul>
+                        <p class="note"><em>Note: This list represents documented companies from available research. The complete ecosystem includes many additional startups across biosensors, synthetic biology, bioelectronics, and digital health domains.</em></p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Si Technologies Tab -->
+            <div id="si-tech" class="tab-content">
+                <h3>Silicon Manufacturing & Foundry Ecosystem</h3>
+                <p class="intro-text">Bio-convergence devices require specialized semiconductor fabrication capabilities. Israel and global partners provide comprehensive manufacturing infrastructure from advanced nodes to mature analog processes.</p>
+                
+                <div class="fab-section">
+                    <h4>🏭 Intel Israel - Advanced Fabrication</h4>
+                    <div class="fab-details">
+                        <p><strong>Facilities:</strong></p>
+                        <ul>
+                            <li><strong>Fab 28 (Kiryat Gat)</strong> - Operational fab with established culture of experimentation and process development</li>
+                            <li><strong>Fab 38 (Under Construction)</strong> - Next-generation facility with strong innovation focus for custom biosensor and bioelectronics ASICs</li>
+                        </ul>
+                        <p><strong>Capabilities:</strong></p>
+                        <ul>
+                            <li><strong>Intel Foundry Services (IFS)</strong> - Custom chip production for medical devices, sensors, lab-on-chip devices</li>
+                            <li><strong>Advanced Nodes:</strong> 10nm, 7nm processes for ultra-low-power implantable devices with high integration</li>
+                            <li><strong>Mature Nodes:</strong> 22nm, 14nm for reliability and analog performance in medical applications</li>
+                            <li><strong>Process Development:</strong> Strong connections to 5 Israeli universities (Materials, Chemical, Electrical Engineering)</li>
+                            <li><strong>Medical-Grade Qualification:</strong> Capability for bio-compatible processes and strict quality standards</li>
+                        </ul>
+                        <p><strong>Bio-Convergence Applications:</strong></p>
+                        <ul>
+                            <li>Custom ASICs for wearable health monitors with edge AI</li>
+                            <li>Ultra-low-power neural interface amplifiers for implants</li>
+                            <li>Sensor interface chips for lab-on-chip diagnostics</li>
+                            <li>Intel Loihi neuromorphic processors for biosignal processing</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="fab-section">
+                    <h4>🔬 Tower Semiconductor - Specialty Analog Foundry</h4>
+                    <div class="fab-details">
+                        <p><strong>Location:</strong> Migdal HaEmek, Israel</p>
+                        <p><strong>Specialization:</strong> Market leader in specialty analog processes for medical devices</p>
+                        <p><strong>Key Capabilities:</strong></p>
+                        <ul>
+                            <li><strong>Medical Imaging Sensors:</strong> X-ray CMOS sensors, intraoral dental imagers</li>
+                            <li><strong>MEMS Fabrication:</strong> Sensors and actuators for implantable and wearable devices</li>
+                            <li><strong>High-Reliability CMOS:</strong> Automotive-grade and medical-grade processes</li>
+                            <li><strong>RF Chips:</strong> Wireless communication for implants and wearables</li>
+                            <li><strong>Multi-Project Wafer (MPW) Services:</strong> Cost-effective prototyping for Israeli startups</li>
+                        </ul>
+                        <p><strong>Bio-Convergence Focus:</strong></p>
+                        <ul>
+                            <li>Primary fab for many Israeli medtech startup ASICs</li>
+                            <li>Proven track record in medical device semiconductor production</li>
+                            <li>Local support for IP security and supply chain control</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="fab-section">
+                    <h4>🇧🇪 imec - Bio-Convergence R&D Powerhouse</h4>
+                    <div class="fab-details">
+                        <p><strong>Headquarters:</strong> Leuven, Belgium | <strong>Proposed:</strong> imec.il Center at Rambam Discovery Tower, Israel</p>
+                        <p><strong>Infrastructure:</strong></p>
+                        <ul>
+                            <li><strong>€3.5+ Billion</strong> invested in 300mm and 200mm semiconductor pilot lines</li>
+                            <li><strong>5,500+ expert scientists</strong> from 96 countries</li>
+                            <li><strong>600+ industry partners</strong> worldwide</li>
+                            <li>Founded 1984 - Leading research hub for advanced CMOS scaling</li>
+                        </ul>
+                        <p><strong>Bio-Convergence Technologies:</strong></p>
+                        <ul>
+                            <li><strong>Photoacoustic Sensing:</strong> Opto-mechanical ultrasound sensors - 100x more sensitive than piezoelectric elements</li>
+                            <li><strong>Lab-on-Chip:</strong> Microfluidic integration with CMOS sensors</li>
+                            <li><strong>Breath Diagnostics:</strong> COVID-19 PCR test from exhaled breath (collaboration with UZ Leuven)</li>
+                            <li><strong>Organ-on-Chip:</strong> Advanced biosensor integration for drug testing platforms</li>
+                            <li><strong>Wearable Sensors:</strong> Ultra-low-power health monitoring chips</li>
+                            <li><strong>Implantable Devices:</strong> Biocompatible packaging and hermetic sealing technologies</li>
+                        </ul>
+                        <p><strong>Israel Initiative:</strong></p>
+                        <ul>
+                            <li><strong>Led by Ilan Spillinger</strong> - EVP & CTO at imec (former Intel senior architect)</li>
+                            <li><strong>Partnership Model:</strong> Non-profit organization seeking funding partners to establish Israeli R&D center</li>
+                            <li><strong>Target Location:</strong> Helmsley Health Discovery Tower at Rambam Hospital, Haifa</li>
+                            <li><strong>Vision:</strong> Bio-Convergence Center of Excellence providing design, prototyping, and testing services</li>
+                            <li><strong>Access to Infrastructure:</strong> Israeli startups gain access to imec's 300mm/200mm fabs and expertise</li>
+                        </ul>
+                        <p><strong>Collaborative Projects (Examples):</strong></p>
+                        <ul>
+                            <li><strong>OnePlanet Research Center:</strong> Precision health tools - swallowable sensors, smart bathroom diagnostics, stress wearables</li>
+                            <li><strong>Through-Skull Brain Imaging:</strong> Novel ultrasound sensors for functional brain monitoring</li>
+                            <li><strong>Microneedle Platforms:</strong> Minimally invasive biomarker detection for cancer monitoring</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="fab-section">
+                    <h4>🏗️ Israel National Bio-Devices Lab</h4>
+                    <div class="fab-details">
+                        <p><strong>Investment:</strong> NIS 113M (~$30M) | <strong>Launch:</strong> 2024</p>
+                        <p><strong>Led by:</strong> Israel Aerospace Industries (IAI) + Baccaramos Technologies</p>
+                        <p><strong>Purpose:</strong> First national biochip/bio-device development and small-batch production facility</p>
+                        <p><strong>Capabilities:</strong></p>
+                        <ul>
+                            <li>Bio-MEMS fabrication and prototyping</li>
+                            <li>Implantable device development and validation</li>
+                            <li>Lab-on-chip small-scale production</li>
+                            <li>Advanced 3D printing for biomedical applications</li>
+                            <li>Advanced packaging (Baccaramos cleanrooms for chip assembly)</li>
+                        </ul>
+                        <p><strong>Partners:</strong></p>
+                        <ul>
+                            <li>Fraunhofer IGB (Germany) - Bioengineering expertise</li>
+                            <li>Ginkgo Bioworks - Synthetic biology</li>
+                            <li>NVIDIA - AI integration for on-chip intelligence</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="fab-section">
+                    <h4>🌍 Global Foundry Options</h4>
+                    <div class="fab-details">
+                        <p><strong>For Reference - International Alternatives:</strong></p>
+                        <ul>
+                            <li><strong>TSMC (Taiwan):</strong> Leading-edge nodes (3nm, 5nm) - for highest performance medical AI chips</li>
+                            <li><strong>GlobalFoundries:</strong> Specialty processes including RF-SOI for wireless medical devices</li>
+                            <li><strong>X-FAB:</strong> MEMS and analog processes optimized for automotive/medical applications</li>
+                            <li><strong>Samsung Foundry:</strong> Advanced nodes with bio-sensor integration options</li>
+                        </ul>
+                        <p><em>Note: Israeli ecosystem (Intel + Tower + National Lab) provides end-to-end capability with advantages in IP security, supply chain control, and proximity to clinical testing sites.</em></p>
+                    </div>
+                </div>
+
+                <div class="fab-section">
+                    <h4>⚙️ Process Technologies for Bio-Convergence</h4>
+                    <div class="fab-details">
+                        <p><strong>Key Process Features Required:</strong></p>
+                        <ul>
+                            <li><strong>Ultra-Low Power:</strong> Sub-threshold operation for battery-powered implants (years of operation)</li>
+                            <li><strong>High-Voltage Tolerance:</strong> For neural stimulation and actuation (typically 5-20V)</li>
+                            <li><strong>Low-Noise Analog:</strong> Amplifiers for microvolt biological signals (ECG, neural spikes)</li>
+                            <li><strong>Biocompatible Top Layers:</strong> Gold, platinum, or specialized polymers for body contact</li>
+                            <li><strong>Hermetic Sealing:</strong> Long-term moisture barrier for implants (10+ year lifetime)</li>
+                            <li><strong>Rad-Hard Options:</strong> For devices that may undergo medical imaging (CT/MRI compatibility)</li>
+                            <li><strong>MEMS Integration:</strong> Pressure sensors, accelerometers, microfluidic channels on-chip</li>
+                            <li><strong>Optical Elements:</strong> Photodiodes, light sources for PPG and optogenetics</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="startup-info-box">
+                    <h4>📋 Strategic Advantages of Israeli Silicon Ecosystem</h4>
+                    <ul>
+                        <li><strong>End-to-End Capability:</strong> Design (universities) → Fabrication (Tower, Intel) → Packaging (Baccaramos, IAI) → Clinical Testing (Rambam, Sheba)</li>
+                        <li><strong>IP Security:</strong> Domestic supply chain reduces risks of technology leakage</li>
+                        <li><strong>Rapid Iteration:</strong> Close proximity between fabs, design houses, and hospitals enables fast prototyping cycles</li>
+                        <li><strong>Government Support:</strong> NIS 100-150M annually from IIA for bio-convergence R&D</li>
+                        <li><strong>Talent Pipeline:</strong> Multidisciplinary training programs bridging engineering and biology</li>
+                        <li><strong>Clinical Data Access:</strong> Unified HMO system with electronic medical records for algorithm development</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function openTab(tabName) {
+            // Hide all tab contents
+            const tabContents = document.getElementsByClassName('tab-content');
+            for (let i = 0; i < tabContents.length; i++) {
+                tabContents[i].classList.remove('active');
+            }
+            
+            // Remove active class from all buttons
+            const tabButtons = document.getElementsByClassName('tab-button');
+            for (let i = 0; i < tabButtons.length; i++) {
+                tabButtons[i].classList.remove('active');
+            }
+            
+            // Show selected tab and mark button as active
+            document.getElementById(tabName).classList.add('active');
+            event.target.classList.add('active');
+        }
+    </script>
+</body>
+</html>

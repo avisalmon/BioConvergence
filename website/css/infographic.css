@@ -1,0 +1,921 @@
+/* ============================================
+   Bio-Convergence Israel - Infographic Styles
+   Interactive Visual Report
+   ============================================ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary-blue: #0066B3;
+    --dark-blue: #004080;
+    --light-blue: #E6F2F9;
+    --accent-teal: #00A3A3;
+    --accent-purple: #8B5CF6;
+    --accent-orange: #FF8C42;
+    --accent-green: #10B981;
+    --text-dark: #1F2937;
+    --text-medium: #6B7280;
+    --text-light: #9CA3AF;
+    --bg-white: #FFFFFF;
+    --bg-light: #F9FAFB;
+    --bg-dark: #111827;
+}
+
+body {
+    font-family: 'Open Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #F0F9FF 0%, #E0F2FE 100%);
+    color: var(--text-dark);
+    overflow-x: hidden;
+}
+
+.container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+/* Header */
+.infographic-header {
+    background: linear-gradient(135deg, var(--primary-blue) 0%, var(--dark-blue) 100%);
+    color: white;
+    padding: 40px 0;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.infographic-header::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: url('data:image/svg+xml,<svg width="100" height="100" xmlns="http://www.w3.org/2000/svg"><circle cx="50" cy="50" r="2" fill="white" opacity="0.1"/></svg>');
+    animation: float 20s linear infinite;
+}
+
+@keyframes float {
+    0% { transform: translateY(0); }
+    100% { transform: translateY(-100px); }
+}
+
+.back-link {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    display: inline-block;
+    margin-bottom: 20px;
+    opacity: 0.9;
+    transition: opacity 0.3s;
+}
+
+.back-link:hover {
+    opacity: 1;
+}
+
+.infographic-header h1 {
+    font-size: 56px;
+    font-weight: 800;
+    margin-bottom: 12px;
+    position: relative;
+    z-index: 1;
+}
+
+.subtitle {
+    font-size: 24px;
+    font-weight: 300;
+    opacity: 0.95;
+    position: relative;
+    z-index: 1;
+}
+
+/* Sections */
+.infographic-section {
+    padding: 100px 0;
+    position: relative;
+}
+
+.section-heading {
+    font-size: 42px;
+    font-weight: 800;
+    color: var(--primary-blue);
+    text-align: center;
+    margin-bottom: 60px;
+    position: relative;
+}
+
+.section-heading::after {
+    content: '';
+    display: block;
+    width: 100px;
+    height: 4px;
+    background: linear-gradient(90deg, var(--primary-blue), var(--accent-teal));
+    margin: 20px auto 0;
+    border-radius: 2px;
+}
+
+/* Section 1: Convergence Visual */
+.convergence-visual {
+    background: var(--bg-white);
+}
+
+.convergence-diagram {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    position: relative;
+}
+
+.convergence-circle {
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    animation: pulse 3s ease-in-out infinite;
+}
+
+.convergence-circle.silicon {
+    background: linear-gradient(135deg, #0066B3 0%, #0088DD 100%);
+    box-shadow: 0 0 40px rgba(0, 102, 179, 0.4);
+}
+
+.convergence-circle.biology {
+    background: linear-gradient(135deg, #10B981 0%, #059669 100%);
+    box-shadow: 0 0 40px rgba(16, 185, 129, 0.4);
+}
+
+.circle-content {
+    text-align: center;
+    color: white;
+    padding: 30px;
+}
+
+.convergence-circle .icon {
+    font-size: 60px;
+    margin-bottom: 15px;
+}
+
+.convergence-circle h3 {
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+.convergence-circle ul {
+    list-style: none;
+    font-size: 14px;
+    opacity: 0.95;
+}
+
+.convergence-circle li {
+    padding: 5px 0;
+}
+
+.convergence-center {
+    width: 320px;
+    height: 320px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--accent-purple) 0%, #7C3AED 100%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-align: center;
+    position: relative;
+    box-shadow: 0 20px 60px rgba(139, 92, 246, 0.5);
+    z-index: 10;
+}
+
+.center-pulse {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    border: 3px solid rgba(255, 255, 255, 0.5);
+    animation: pulse-ring 2s ease-out infinite;
+}
+
+@keyframes pulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+}
+
+@keyframes pulse-ring {
+    0% {
+        transform: scale(1);
+        opacity: 1;
+    }
+    100% {
+        transform: scale(1.4);
+        opacity: 0;
+    }
+}
+
+.convergence-center h2 {
+    font-size: 36px;
+    font-weight: 800;
+    line-height: 1.1;
+    margin-bottom: 10px;
+}
+
+.convergence-center p {
+    font-size: 16px;
+    font-weight: 300;
+}
+
+/* Section 2: Market Opportunity */
+.market-opportunity {
+    background: linear-gradient(135deg, #1F2937 0%, #111827 100%);
+    color: white;
+}
+
+.market-opportunity .section-heading {
+    color: white;
+}
+
+.market-opportunity .section-heading::after {
+    background: linear-gradient(90deg, white, var(--accent-teal));
+}
+
+.market-stats-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+    margin-bottom: 80px;
+}
+
+.big-stat {
+    text-align: center;
+    padding: 50px 30px;
+    border-radius: 16px;
+    position: relative;
+    overflow: hidden;
+    transform: translateY(0);
+    transition: transform 0.3s ease;
+}
+
+.big-stat:hover {
+    transform: translateY(-10px);
+}
+
+.big-stat.primary {
+    background: linear-gradient(135deg, var(--accent-teal) 0%, #0D9488 100%);
+}
+
+.big-stat.secondary {
+    background: linear-gradient(135deg, var(--accent-orange) 0%, #F97316 100%);
+}
+
+.big-stat.tertiary {
+    background: linear-gradient(135deg, var(--accent-purple) 0%, #7C3AED 100%);
+}
+
+.stat-icon {
+    font-size: 60px;
+    margin-bottom: 20px;
+}
+
+.stat-number {
+    font-size: 72px;
+    font-weight: 800;
+    line-height: 1;
+    margin-bottom: 15px;
+}
+
+.stat-label {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.stat-growth {
+    font-size: 14px;
+    opacity: 0.9;
+    font-weight: 400;
+}
+
+.market-challenge {
+    max-width: 800px;
+    margin: 0 auto;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 40px;
+    border-radius: 12px;
+    backdrop-filter: blur(10px);
+}
+
+.market-challenge h3 {
+    font-size: 28px;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.challenge-visual {
+    margin-bottom: 20px;
+}
+
+.challenge-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.challenge-year {
+    width: 80px;
+    font-weight: 700;
+    font-size: 18px;
+}
+
+.challenge-bar {
+    height: 50px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    padding: 0 20px;
+    font-weight: 700;
+    transition: width 2s ease;
+}
+
+.challenge-note {
+    text-align: center;
+    font-style: italic;
+    opacity: 0.9;
+    margin-top: 20px;
+}
+
+/* Section 3: Ecosystem Map */
+.ecosystem-map {
+    background: var(--bg-light);
+}
+
+.ecosystem-visual {
+    max-width: 1000px;
+    margin: 0 auto;
+    height: 700px;
+    position: relative;
+}
+
+.ecosystem-center {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 280px;
+    height: 280px;
+    z-index: 10;
+}
+
+.center-badge {
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, var(--primary-blue) 0%, var(--dark-blue) 100%);
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-align: center;
+    box-shadow: 0 20px 60px rgba(0, 102, 179, 0.4);
+    animation: rotate-slow 30s linear infinite;
+}
+
+@keyframes rotate-slow {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+.center-badge h3 {
+    font-size: 32px;
+    font-weight: 800;
+    margin-bottom: 8px;
+    animation: rotate-counter 30s linear infinite;
+}
+
+.center-badge p {
+    font-size: 14px;
+    opacity: 0.9;
+    animation: rotate-counter 30s linear infinite;
+}
+
+@keyframes rotate-counter {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(-360deg); }
+}
+
+.ecosystem-orbit {
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
+
+.orbit-item {
+    position: absolute;
+    animation: orbit 20s linear infinite;
+}
+
+.orbit-1 { top: 5%; left: 50%; transform: translateX(-50%); animation-delay: 0s; }
+.orbit-2 { top: 25%; right: 10%; animation-delay: -3.33s; }
+.orbit-3 { top: 60%; right: 5%; animation-delay: -6.66s; }
+.orbit-4 { bottom: 5%; left: 50%; transform: translateX(-50%); animation-delay: -10s; }
+.orbit-5 { top: 60%; left: 5%; animation-delay: -13.33s; }
+.orbit-6 { top: 25%; left: 10%; animation-delay: -16.66s; }
+
+@keyframes orbit {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-20px); }
+}
+
+.orbit-card {
+    background: white;
+    padding: 24px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    text-align: center;
+    min-width: 160px;
+    transition: all 0.3s ease;
+}
+
+.orbit-card:hover {
+    transform: scale(1.1);
+    box-shadow: 0 15px 40px rgba(0, 102, 179, 0.3);
+}
+
+.orbit-icon {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.orbit-card h4 {
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--primary-blue);
+    margin-bottom: 12px;
+}
+
+.orbit-stat {
+    font-size: 32px;
+    font-weight: 800;
+    color: var(--accent-teal);
+    margin-bottom: 8px;
+}
+
+.orbit-card p {
+    font-size: 12px;
+    color: var(--text-medium);
+    line-height: 1.4;
+}
+
+/* Section 4: Tech Stack */
+.tech-stack {
+    background: var(--bg-white);
+}
+
+.tech-hexagon-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.tech-hexagon {
+    aspect-ratio: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.tech-hexagon:hover {
+    transform: scale(1.1) rotate(5deg);
+}
+
+.hexagon-inner {
+    width: 200px;
+    height: 200px;
+    background: linear-gradient(135deg, var(--primary-blue) 0%, var(--accent-teal) 100%);
+    clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    box-shadow: 0 10px 30px rgba(0, 102, 179, 0.3);
+    transition: all 0.3s ease;
+}
+
+.tech-hexagon:hover .hexagon-inner {
+    box-shadow: 0 15px 40px rgba(0, 163, 163, 0.5);
+}
+
+.hex-icon {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.hexagon-inner h4 {
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+/* Section 5: Partners Network */
+.partners-network {
+    background: var(--bg-light);
+}
+
+.network-diagram {
+    max-width: 800px;
+    height: 600px;
+    margin: 0 auto;
+    position: relative;
+}
+
+.connection-lines {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+}
+
+.connection-lines line {
+    animation: pulse-line 2s ease-in-out infinite;
+}
+
+@keyframes pulse-line {
+    0%, 100% { opacity: 0.3; }
+    50% { opacity: 0.7; }
+}
+
+.network-center {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: linear-gradient(135deg, var(--accent-purple) 0%, #7C3AED 100%);
+    color: white;
+    padding: 30px 40px;
+    border-radius: 16px;
+    text-align: center;
+    box-shadow: 0 15px 40px rgba(139, 92, 246, 0.4);
+    z-index: 10;
+    min-width: 280px;
+}
+
+.network-center h3 {
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    line-height: 1.2;
+}
+
+.network-center p {
+    font-size: 14px;
+    opacity: 0.95;
+}
+
+.network-node {
+    position: absolute;
+    z-index: 5;
+}
+
+.node-1 { top: 5%; left: 15%; }
+.node-2 { top: 5%; right: 15%; }
+.node-3 { bottom: 5%; left: 15%; }
+.node-4 { bottom: 5%; right: 15%; }
+
+.node-content {
+    background: white;
+    padding: 24px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    min-width: 160px;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.node-content:hover {
+    transform: scale(1.1);
+    box-shadow: 0 15px 40px rgba(0, 102, 179, 0.3);
+}
+
+.node-content h4 {
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--primary-blue);
+    margin-bottom: 10px;
+}
+
+.node-content p {
+    font-size: 13px;
+    color: var(--text-medium);
+    margin: 4px 0;
+}
+
+/* Section 6: Roadmap */
+.roadmap-visual {
+    background: var(--bg-white);
+}
+
+.roadmap-timeline {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 0;
+}
+
+.roadmap-item {
+    flex: 1;
+    text-align: center;
+}
+
+.roadmap-marker {
+    margin-bottom: 20px;
+}
+
+.year-label {
+    display: inline-block;
+    background: linear-gradient(135deg, var(--primary-blue) 0%, var(--accent-teal) 100%);
+    color: white;
+    padding: 12px 28px;
+    border-radius: 30px;
+    font-weight: 700;
+    font-size: 16px;
+    box-shadow: 0 8px 20px rgba(0, 102, 179, 0.3);
+}
+
+.roadmap-content {
+    background: white;
+    padding: 30px 24px;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+    min-height: 220px;
+    transition: all 0.3s ease;
+}
+
+.roadmap-content:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 32px rgba(0, 102, 179, 0.2);
+}
+
+.roadmap-content h3 {
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--text-dark);
+    margin-bottom: 20px;
+}
+
+.roadmap-content ul {
+    list-style: none;
+    text-align: left;
+}
+
+.roadmap-content li {
+    padding: 8px 0;
+    font-size: 14px;
+    color: var(--text-medium);
+    position: relative;
+    padding-left: 20px;
+}
+
+.roadmap-content li::before {
+    content: '✓';
+    position: absolute;
+    left: 0;
+    color: var(--accent-teal);
+    font-weight: 700;
+}
+
+.roadmap-arrow {
+    font-size: 32px;
+    color: var(--primary-blue);
+    font-weight: 700;
+    padding: 0 20px;
+}
+
+/* Section 7: Innovators */
+.innovators-showcase {
+    background: var(--bg-light);
+}
+
+.innovators-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 32px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.innovator-card {
+    background: white;
+    padding: 32px;
+    border-radius: 16px;
+    text-align: center;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    border-top: 4px solid var(--accent-teal);
+}
+
+.innovator-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 16px 40px rgba(0, 163, 163, 0.2);
+}
+
+.innovator-icon {
+    font-size: 56px;
+    margin-bottom: 16px;
+}
+
+.innovator-card h4 {
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--text-dark);
+    margin-bottom: 8px;
+}
+
+.innovator-category {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--accent-teal);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 12px;
+}
+
+.innovator-desc {
+    font-size: 14px;
+    color: var(--text-medium);
+    line-height: 1.6;
+}
+
+/* Section 8: CTA */
+.cta-section {
+    background: linear-gradient(135deg, var(--primary-blue) 0%, var(--dark-blue) 100%);
+    color: white;
+    text-align: center;
+}
+
+.cta-content h2 {
+    font-size: 48px;
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+
+.cta-content > p {
+    font-size: 20px;
+    margin-bottom: 50px;
+    opacity: 0.95;
+}
+
+.cta-opportunities {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 32px;
+    margin-bottom: 50px;
+}
+
+.cta-box {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 32px;
+    border-radius: 12px;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.cta-box h3 {
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.cta-box p {
+    font-size: 15px;
+    opacity: 0.9;
+}
+
+.cta-buttons {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.cta-button {
+    padding: 16px 40px;
+    font-size: 18px;
+    font-weight: 700;
+    text-decoration: none;
+    border-radius: 50px;
+    transition: all 0.3s ease;
+    display: inline-block;
+}
+
+.cta-button.primary {
+    background: white;
+    color: var(--primary-blue);
+}
+
+.cta-button.primary:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 30px rgba(255, 255, 255, 0.3);
+}
+
+.cta-button.secondary {
+    background: transparent;
+    color: white;
+    border: 2px solid white;
+}
+
+.cta-button.secondary:hover {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+/* Footer */
+.infographic-footer {
+    background: var(--bg-dark);
+    color: white;
+    padding: 30px 0;
+    text-align: center;
+}
+
+.infographic-footer p {
+    font-size: 14px;
+    opacity: 0.8;
+}
+
+.infographic-footer a {
+    color: var(--accent-teal);
+    text-decoration: none;
+}
+
+.infographic-footer a:hover {
+    text-decoration: underline;
+}
+
+/* Responsive Design */
+@media (max-width: 1200px) {
+    .convergence-diagram {
+        flex-direction: column;
+        gap: 40px;
+    }
+    
+    .convergence-circle,
+    .convergence-center {
+        width: 260px;
+        height: 260px;
+    }
+}
+
+@media (max-width: 992px) {
+    .market-stats-grid,
+    .tech-hexagon-grid,
+    .innovators-grid,
+    .cta-opportunities {
+        grid-template-columns: 1fr;
+    }
+    
+    .roadmap-timeline {
+        flex-direction: column;
+        gap: 30px;
+    }
+    
+    .roadmap-arrow {
+        transform: rotate(90deg);
+    }
+}
+
+@media (max-width: 768px) {
+    .infographic-header h1 {
+        font-size: 36px;
+    }
+    
+    .section-heading {
+        font-size: 32px;
+    }
+    
+    .ecosystem-visual {
+        height: 900px;
+    }
+    
+    .network-diagram {
+        height: 800px;
+    }
+}
